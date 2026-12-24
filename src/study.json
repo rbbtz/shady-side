@@ -1,0 +1,105 @@
+{
+  "trips": 300,
+  "day": "July 15",
+  "hours": [
+    {
+      "hour": 8,
+      "height": 25,
+      "walk": 22.3,
+      "direct": 5.43,
+      "shady": 2.3,
+      "extra": 2.01,
+      "street": 0.286
+    },
+    {
+      "hour": 9,
+      "height": 36,
+      "walk": 22.3,
+      "direct": 8,
+      "shady": 4.29,
+      "extra": 2.01,
+      "street": 0.392
+    },
+    {
+      "hour": 10,
+      "height": 47,
+      "walk": 22.3,
+      "direct": 9.89,
+      "shady": 6.2,
+      "extra": 1.96,
+      "street": 0.48
+    },
+    {
+      "hour": 11,
+      "height": 58,
+      "walk": 22.3,
+      "direct": 10.76,
+      "shady": 7.64,
+      "extra": 1.68,
+      "street": 0.522
+    },
+    {
+      "hour": 12,
+      "height": 67,
+      "walk": 22.3,
+      "direct": 10.55,
+      "shady": 8.29,
+      "extra": 1.5,
+      "street": 0.514
+    },
+    {
+      "hour": 13,
+      "height": 71,
+      "walk": 22.3,
+      "direct": 11.03,
+      "shady": 9.12,
+      "extra": 1.49,
+      "street": 0.543
+    },
+    {
+      "hour": 14,
+      "height": 67,
+      "walk": 22.3,
+      "direct": 10.64,
+      "shady": 8.46,
+      "extra": 1.62,
+      "street": 0.52
+    },
+    {
+      "hour": 15,
+      "height": 58,
+      "walk": 22.3,
+      "direct": 10.53,
+      "shady": 7.26,
+      "extra": 2,
+      "street": 0.508
+    },
+    {
+      "hour": 16,
+      "height": 48,
+      "walk": 22.3,
+      "direct": 9.5,
+      "shady": 5.46,
+      "extra": 2.07,
+      "street": 0.464
+    },
+    {
+      "hour": 17,
+      "height": 37,
+      "walk": 22.3,
+      "direct": 8,
+      "shady": 3.98,
+      "extra": 2.14,
+      "street": 0.398
+    },
+    {
+      "hour": 18,
+      "height": 25,
+      "walk": 22.3,
+      "direct": 5.82,
+      "shady": 2.53,
+      "extra": 1.97,
+      "street": 0.299
+    }
+  ]
+}
