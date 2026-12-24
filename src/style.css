@@ -561,3 +561,16 @@ h3 {
     scroll-behavior: smooth;
   }
 }
+
+@media (max-width: 360px) {
+  .bars {
+    grid-template-columns: repeat(11, minmax(0, 1fr));
+    gap: 3px;
+  }
+  .bars b {
+    font-size: 12px;
+  }
+  .bars > div:nth-child(even) span {
+    visibility: hidden;
+  }
+}
