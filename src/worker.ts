@@ -7,10 +7,10 @@ export type Answer = { id: number; seek: boolean; extra: number; height: number;
 
 /** Colors for each level of shade, from full sun to full shade. */
 const STOPS: [number, number[]][] = [
-  [0, [255, 212, 0]],
-  [0.2, [240, 190, 20]],
-  [0.8, [92, 72, 200]],
-  [1, [44, 26, 146]],
+  [0, [245, 236, 194]],
+  [0.2, [221, 214, 164]],
+  [0.8, [109, 157, 104]],
+  [1, [67, 119, 66]],
 ];
 const INK = new Uint32Array(256);
 for (let i = 0; i < 256; i++) {

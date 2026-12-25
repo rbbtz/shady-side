@@ -6,7 +6,7 @@
 
 [![Test and publish](https://github.com/rbbtz/shady-side/actions/workflows/deploy.yml/badge.svg)](https://github.com/rbbtz/shady-side/actions/workflows/deploy.yml)
 
-![A yellow and indigo map of Brooklyn shadows with a red walking route beside the headline Take the shady side](public/screenshot.png)
+![A pale yellow and green map of Brooklyn shadows with a coral walking route beside the headline Take the shady side](public/screenshot.png)
 
 ## The problem
 
@@ -49,7 +49,9 @@ At 5 pm it cuts the sun in half. At 1 pm the sun is almost overhead, so it barel
 
 ## How the design works
 
-The page is a street at 5 pm. Yellow is where the sun lands and indigo is where it does not. The headline throws its own shadow, which turns and stretches as you move the sun.
+The page is a street at 5 pm. Pale yellow is where the sun lands and green is where it does not. The headline throws its own shadow, which turns and stretches as you move the sun.
+
+The colors come from one set in _A Dictionary of Color Combinations_, which Sanzo Wada began in the 1930s. Every project of mine uses the same set.
 
 ## How it works
 

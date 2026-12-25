@@ -29,7 +29,7 @@ export class City {
     const ratio = devicePixelRatio;
     const night = s.height <= 0;
     c.setTransform(ratio, 0, 0, ratio, 0, 0);
-    c.fillStyle = night ? "#2c1a92" : "#ffd400";
+    c.fillStyle = night ? "#437742" : "#f5ecc2";
     c.fillRect(0, 0, w, h);
     c.translate(w / 2 - v.x * v.zoom, h / 2 - v.y * v.zoom);
     c.scale(v.zoom, v.zoom);
@@ -54,9 +54,9 @@ export class City {
     c.lineJoin = c.lineCap = "round";
     if (s.direct && s.best) {
       line(s.direct, 8, "#fff");
-      line(s.direct, 4, "#000", [0.1, 8]);
+      line(s.direct, 4, "#253122", [0.1, 8]);
       line(s.best, 13, "#fff");
-      line(s.best, 8, "#ff2457");
+      line(s.best, 8, "#f48067");
     }
     c.setLineDash([]);
     for (const [name, p] of [
@@ -67,7 +67,7 @@ export class City {
       c.setTransform(ratio, 0, 0, ratio, x * ratio, y * ratio);
       c.beginPath();
       c.arc(0, 0, 17, 0, 7);
-      c.fillStyle = "#000";
+      c.fillStyle = "#253122";
       c.fill();
       c.lineWidth = 3;
       c.strokeStyle = "#fff";
@@ -108,7 +108,7 @@ export class City {
       c.lineWidth = 4;
       c.strokeStyle = "#fff";
       c.strokeText(text, 0, 0);
-      c.fillStyle = "#000";
+      c.fillStyle = "#253122";
       c.fillText(text, 0, 0);
       c.restore();
     }

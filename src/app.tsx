@@ -44,7 +44,7 @@ const mins = (n: number) => {
 
 /** The map's colors for sun and shade, so the strips and the map read the same way. */
 const tint = (sunny: number) =>
-  sunny >= 0.5 ? `color-mix(in srgb, #ffd400 ${Math.round(sunny * 200 - 100)}%, #5c48c8)` : `color-mix(in srgb, #5c48c8 ${Math.round(sunny * 200)}%, #2c1a92)`;
+  sunny >= 0.5 ? `color-mix(in srgb, #f5ecc2 ${Math.round(sunny * 200 - 100)}%, #6d9d68)` : `color-mix(in srgb, #6d9d68 ${Math.round(sunny * 200)}%, #437742)`;
 
 /** The headline's shadow, thrown away from the sun and longer when the sun is low. */
 function cast(height: number, compass: number) {
@@ -54,7 +54,7 @@ function cast(height: number, compass: number) {
   const n = Math.ceil(long);
   return Array.from(
     { length: n },
-    (_, i) => `${((-Math.sin(a) * long * (i + 1)) / n).toFixed(1)}px ${((Math.cos(a) * long * (i + 1)) / n).toFixed(1)}px 0 #f2a900`,
+    (_, i) => `${((-Math.sin(a) * long * (i + 1)) / n).toFixed(1)}px ${((Math.cos(a) * long * (i + 1)) / n).toFixed(1)}px 0 #f48067`,
   ).join(",");
 }
 

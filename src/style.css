@@ -19,10 +19,10 @@
   size-adjust: 76%;
 }
 :root {
-  --sun: #ffd400;
-  --shade: #2c1a92;
-  --deep: #1c0f66;
-  --route: #ff2457;
+  --sun: #f5ecc2;
+  --shade: #437742;
+  --deep: #253122;
+  --route: #f48067;
   --pad: clamp(20px, 2.4vw, 36px);
 }
 * {
@@ -83,7 +83,7 @@ button {
 .stage header {
   grid-area: head;
   background: var(--sun);
-  color: #000;
+  color: #253122;
   padding: calc(var(--pad) * 0.9) var(--pad) var(--pad);
   overflow: hidden;
   position: relative;
@@ -116,7 +116,7 @@ header p {
   top: 0;
   height: 100vh;
   background: var(--sun);
-  color: #000;
+  color: #253122;
 }
 .map canvas {
   position: absolute;
@@ -135,7 +135,7 @@ header p {
 .zoom button {
   width: 48px;
   height: 48px;
-  background: #000;
+  background: #253122;
   color: #fff;
   border: 0;
   font-size: 24px;
@@ -145,14 +145,14 @@ header p {
 }
 .zoom button:hover {
   background: var(--route);
-  color: #000;
+  color: #253122;
 }
 .hint,
 .failed {
   position: absolute;
   left: 16px;
   bottom: 16px;
-  background: #000;
+  background: #253122;
   color: #fff;
   padding: 8px 14px;
   font-weight: 700;
@@ -161,7 +161,7 @@ header p {
 .failed {
   bottom: 64px;
   background: #fff;
-  color: #000;
+  color: #253122;
 }
 
 .panel {
@@ -196,7 +196,7 @@ header p {
   border-radius: 4px;
 }
 .way p .dots {
-  background: radial-gradient(circle at 3.5px 50%, #000 2px, transparent 2.6px) 0 0 / 7px 100% #fff;
+  background: radial-gradient(circle at 3.5px 50%, #253122 2px, transparent 2.6px) 0 0 / 7px 100% #fff;
 }
 .way > b {
   font-size: 34px;
@@ -312,13 +312,13 @@ legend {
 }
 button[aria-pressed="true"] {
   background: #fff;
-  color: #000;
+  color: #253122;
   border-color: #fff;
 }
 .panel button:hover:not([aria-pressed="true"]),
 .turns button:hover:not([aria-pressed="true"]) {
   background: var(--sun);
-  color: #000;
+  color: #253122;
   border-color: var(--sun);
 }
 .choices {
@@ -345,7 +345,7 @@ button[aria-pressed="true"] {
 }
 .search label {
   display: flex;
-  background: #000;
+  background: #253122;
   width: 46px;
   place-content: center;
   align-items: center;
@@ -360,7 +360,7 @@ button[aria-pressed="true"] {
   border: 0;
   border-radius: 0;
   background: #fff;
-  color: #000;
+  color: #253122;
   padding: 0 12px;
   font-weight: 650;
 }
@@ -371,7 +371,7 @@ button[aria-pressed="true"] {
   right: 0;
   z-index: 3;
   background: #fff;
-  color: #000;
+  color: #253122;
 }
 .found div {
   padding: 11px 12px;
@@ -416,7 +416,7 @@ h2 {
   grid-template-columns: 1.4fr 1fr 6em;
   gap: 16px;
   padding: 10px 0;
-  border-top: 2px solid #5a48c4;
+  border-top: 2px solid #6d9d68;
   align-items: baseline;
 }
 .turns ol b {
@@ -439,7 +439,7 @@ h2 {
 
 .proof {
   background: var(--sun);
-  color: #000;
+  color: #253122;
   padding: clamp(48px, 7vw, 104px) var(--pad);
 }
 .proof h2 {
